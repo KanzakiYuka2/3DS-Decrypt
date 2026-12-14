@@ -57,6 +57,15 @@ cd 3DS-Decrypt
 
 ## Usage
 
+### Desktop interface
+
+Run `python decrypt_gui.py` from this folder. On this Mac, the existing virtual
+environment can launch it with `./.venv/bin/python decrypt_gui.py`.
+
+Choose a `.cia` or `.3ds` file, choose the output folder, and click **Decrypt**.
+The interface saves a separate `*-decrypted` copy for either format. It uses
+Tkinter, which must be available in the Python environment you launch it with.
+
 ### Decrypt a `.3ds` file
 
 ```bash
